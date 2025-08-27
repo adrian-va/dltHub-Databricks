@@ -1,0 +1,11 @@
+dlt[postgres]>=1.11.0
+pyodbc
+scrapy
+dlt[databricks]
+dlt[s3]
+dlt[sql_database]
+dlt[az]
+sqlalchemy
+pyarrow
+pandas
+numpy

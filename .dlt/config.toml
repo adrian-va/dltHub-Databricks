@@ -1,0 +1,9 @@
+# S3
+[sales.sources]
+bucket_url = "..."
+
+# config.toml
+[users.sources] 
+bucket_url="..."
+file_glob="*.csv"
+
